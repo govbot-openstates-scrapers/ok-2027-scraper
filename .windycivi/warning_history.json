@@ -50,5 +50,13 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-04": {
+    "warning_count": 0,
+    "error_count": 3,
+    "skipped_count": 0,
+    "sample_warnings": [],
+    "failure_type": "N2_CONNECTIVITY",
+    "error_summary": "        chunked=chunked, "
   }
 }
