@@ -91,5 +91,16 @@
     ],
     "failure_type": "NONE",
     "error_summary": ""
+  },
+  "2026-12-08": {
+    "warning_count": 2,
+    "error_count": 1,
+    "skipped_count": 0,
+    "sample_warnings": [
+      "17:00:41 WARNING openstates: No house_speaker in 2027 extras; roll calls will list the title",
+      "17:00:45 WARNING openstates: skipping likely bad bill due to identifier SB9999"
+    ],
+    "failure_type": "NONE",
+    "error_summary": ""
   }
 }
