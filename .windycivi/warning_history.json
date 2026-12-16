@@ -174,8 +174,8 @@
     "error_count": 1,
     "skipped_count": 0,
     "sample_warnings": [
-      "01:28:16 WARNING openstates: No house_speaker in 2027 extras; roll calls will list the title",
-      "01:28:24 WARNING openstates: skipping likely bad bill due to identifier SB9999"
+      "16:15:57 WARNING openstates: No house_speaker in 2027 extras; roll calls will list the title",
+      "16:15:58 WARNING openstates: skipping likely bad bill due to identifier SB9999"
     ],
     "failure_type": "NONE",
     "error_summary": ""
